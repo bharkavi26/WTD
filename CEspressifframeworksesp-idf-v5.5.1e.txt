@@ -1,0 +1,3 @@
+C:\Espressif\frameworks\esp-idf-v5.5.1>espsecure.py generate_signing_key --version 2 C:\my_secureboot_project\keys\secure_boot_v2_key.bin
+espsecure.py v4.10.dev2
+RSA 3072 private key in PEM format written to C:\my_secureboot_project\keys\secure_boot_v2_key.bin
